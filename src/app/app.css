@@ -1,0 +1,131 @@
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #e5e9e7;
+}
+
+.header-content {
+  align-items: center;
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+  margin: 0 auto;
+  max-width: 1160px;
+  min-height: 76px;
+  padding: 0 1.5rem;
+}
+
+.brand {
+  align-items: center;
+  color: #183c32;
+  display: inline-flex;
+  font-size: 1.2rem;
+  font-weight: 750;
+  gap: 0.65rem;
+  letter-spacing: -0.03em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.brand-mark {
+  align-items: center;
+  background: #e8f3ed;
+  border-radius: 0.7rem;
+  color: #267451;
+  display: inline-flex;
+  font-size: 0.8rem;
+  height: 2.2rem;
+  justify-content: center;
+  letter-spacing: 0;
+  width: 2.2rem;
+}
+
+.main-nav {
+  align-items: center;
+  display: flex;
+  gap: 0.35rem;
+}
+
+.main-nav a {
+  border-radius: 0.6rem;
+  color: #52635c;
+  font-size: 0.92rem;
+  font-weight: 550;
+  padding: 0.65rem 0.8rem;
+  text-decoration: none;
+  transition:
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  background: #edf5f0;
+  color: #216443;
+}
+
+.main-nav a:focus-visible,
+.brand:focus-visible {
+  outline: 3px solid #80bd9a;
+  outline-offset: 3px;
+}
+
+main {
+  margin: 0 auto;
+  max-width: 1160px;
+  min-height: calc(100vh - 76px);
+  padding: 2.5rem 1.5rem;
+}
+
+.eyebrow {
+  color: #347553;
+  font-size: 0.76rem;
+  font-weight: 750;
+  letter-spacing: 0.11em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+main h1 {
+  color: #183c32;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -0.04em;
+  line-height: 1.12;
+  margin: 0.65rem 0;
+}
+
+.lead {
+  color: #52635c;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 680px;
+}
+
+@media (max-width: 680px) {
+  .header-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding-bottom: 0.75rem;
+    padding-top: 1rem;
+  }
+
+  .main-nav {
+    flex-wrap: wrap;
+    margin-left: -0.8rem;
+  }
+
+  .main-nav a {
+    font-size: 0.85rem;
+    padding: 0.55rem 0.7rem;
+  }
+
+  main {
+    padding: 1.5rem 1rem;
+  }
+}

@@ -1,0 +1,35 @@
+<header class="site-header">
+  <div class="header-content">
+    <a class="brand" routerLink="/" aria-label="ConectaBarrio, inicio">
+      <span class="brand-mark" aria-hidden="true">CB</span>
+      <span>{{ title() }}</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a
+        routerLink="/"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+        ariaCurrentWhenActive="page"
+      >
+        Inicio
+      </a>
+      <a
+        routerLink="/solicitudes"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }"
+        ariaCurrentWhenActive="page"
+      >
+        Solicitudes
+      </a>
+      <a routerLink="/solicitudes/nueva" routerLinkActive="active" ariaCurrentWhenActive="page">
+        Nueva solicitud
+      </a>
+      <a routerLink="/lideres" routerLinkActive="active" ariaCurrentWhenActive="page"> Líderes </a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <router-outlet />
+</main>
